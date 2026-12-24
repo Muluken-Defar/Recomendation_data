@@ -529,5 +529,14 @@
     "source": "arXiv - Aerospace",
     "score": 85,
     "created_at": "2026-12-24T09:37:36.989903Z"
+  },
+  {
+    "id": "51f1f2517520e3cb9b4222b7bb1cbadc03a3755d2f99f028352c2a41266aed8b",
+    "title": "Geometry-Generalizable Generative Implicit Neural Representation for Multi-Field Reconstruction from Sparse Velocity Measurements",
+    "message": "✈️ NEW AVIATION OPPORTUNITY\n\nGeometry-Generalizable Generative Implicit Neural Representation for Multi-Field Reconstruction from Sparse Velocity Measurements\n\nScore: 85/100\narXiv:2612.39178v1 Announce Type: new \nAbstract: We introduce Geometry-Generalizable Generative Implicit Neural Representation (G3INR) for reconstructing multiple flow fields on geometries unseen during training. G3INR takes the known geometry, available case parameters, and sparse measurements of b\n\n🔗 Apply / View Here\n📡 Source: arXiv - Aerospace",
+    "url": "https://arxiv.org/abs/2612.39178",
+    "source": "arXiv - Aerospace",
+    "score": 85,
+    "created_at": "2026-12-24T09:37:51.832250Z"
   }
 ]
