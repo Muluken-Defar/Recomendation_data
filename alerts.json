@@ -1,14 +1,5 @@
 [
   {
-    "id": "d83a856607b58afde171dc2794f487a0af217e3f32f1498bbb5796650755a056",
-    "title": "Market beyond your means",
-    "message": "✈️ NEW AVIATION OPPORTUNITY\n\nMarket beyond your means\n\nScore: 10 (keyword fallback - Gemini unavailable this run)\n\n🔗 Apply / View Here\n📡 Source: OpenAI Blog",
-    "url": "https://openai.com/index/market-beyond-your-means",
-    "source": "OpenAI Blog",
-    "score": 10,
-    "created_at": "2026-12-21T13:48:55.631585Z"
-  },
-  {
     "id": "c047cddd8bf5bd86964a0ff0ec24afd836d98f73aeb62a5adfcfd62ccb18acfd",
     "title": "Boeing 777X engine setback: Emirates drops 2027 plans - <b>Aerospace</b> Global News",
     "message": "✈️ NEW AVIATION OPPORTUNITY\n\nBoeing 777X engine setback: Emirates drops 2027 plans - Aerospace Global News\n\nScore: 90/100\nAviation Week reports that the alternative design GE is pursuing would stiffen the component and incorporate a damper to reduce vibration. GE ...\n\n🔗 Apply / View Here\n📡 Source: Google Alert - Aviation Week",
@@ -898,5 +889,14 @@
     "source": "Google Alert - Aviation Week",
     "score": 50,
     "created_at": "2026-12-28T19:41:30.418765Z"
+  },
+  {
+    "id": "5df4ce03ca044d6a34ec35bc6b6ce4de5f57273de9cc1834aab8a34bce5669a9",
+    "title": "The Real Reason Why Boeing Built The 787 Dreamliner With A 'No-Bleed' Architecture",
+    "message": "✈️ NEW AVIATION OPPORTUNITY\n\nThe Real Reason Why Boeing Built The 787 Dreamliner With A 'No-Bleed' Architecture\n\nScore: 85/100\nHow advanced electrical engineering gave the world's best-selling widebody an edge.\n\n🔗 Apply / View Here\n📡 Source: Simple Flying",
+    "url": "https://simpleflying.com/real-reason-boeing-built-787-dreamliner-no-bleed-architecture/",
+    "source": "Simple Flying",
+    "score": 85,
+    "created_at": "2026-12-28T19:42:35.301216Z"
   }
 ]
