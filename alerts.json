@@ -1,14 +1,5 @@
 [
   {
-    "id": "d479c9a88cf521215d7ca1567778c02e66530929d0e4325af4877df22f5d3eb7",
-    "title": "How Gemini 4 is helping scientists accelerate their research",
-    "message": "✈️ NEW AVIATION OPPORTUNITY\n\nHow Gemini 4 is helping scientists accelerate their research\n\nScore: 10 (keyword fallback - Gemini unavailable this run)\n\n🔗 Apply / View Here\n📡 Source: Google AI Blog",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-    "source": "Google AI Blog",
-    "score": 10,
-    "created_at": "2026-12-21T13:48:49.449598Z"
-  },
-  {
     "id": "88f5bfc0a828ea1a25fbd3dade3d11c31c145a64263a73f382c8a996f73bbf1b",
     "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
     "message": "✈️ NEW AVIATION OPPORTUNITY\n\nStaying in the loop: Measuring human oversight of agent-mediated AI research\n\nScore: 10 (keyword fallback - Gemini unavailable this run)\n\n🔗 Apply / View Here\n📡 Source: OpenAI Blog",
@@ -898,5 +889,14 @@
     "source": "Google Alert - India Aerospace Scholarship 2027",
     "score": 65,
     "created_at": "2026-12-28T19:41:10.732297Z"
+  },
+  {
+    "id": "c956c7f0a5cd4b804577c5a760eb74e92c37b1ab43331fb7e72e91b599ccfffb",
+    "title": "Spacewalkers Replace Space Station Thermal Control System Pump - Aviation Week",
+    "message": "✈️ NEW AVIATION OPPORTUNITY\n\nSpacewalkers Replace Space Station Thermal Control System Pump - Aviation Week\n\nScore: 75/100\nAstronauts Anil Menon and Joshua Kutryk replaced a failed pump module in the second of three spacewalks to restore the space station's thermal ...\n\n🔗 Apply / View Here\n📡 Source: Google Alert - Aviation Week",
+    "url": "https://www.google.com/url?rct=j&sa=t&url=https://aviationweek.com/space/space-exploration/spacewalkers-replace-space-station-thermal-control-system-pump&ct=ga&cd=CAIyGjI0NWYzN2QwMDg1MDU1NDk6Y29tOmVuOlVT&usg=AOvVaw0hTdeL-YtcUkswkhG_d9nE",
+    "source": "Google Alert - Aviation Week",
+    "score": 75,
+    "created_at": "2026-12-28T19:41:22.108126Z"
   }
 ]
