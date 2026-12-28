@@ -1,14 +1,5 @@
 [
   {
-    "id": "88f5bfc0a828ea1a25fbd3dade3d11c31c145a64263a73f382c8a996f73bbf1b",
-    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-    "message": "✈️ NEW AVIATION OPPORTUNITY\n\nStaying in the loop: Measuring human oversight of agent-mediated AI research\n\nScore: 10 (keyword fallback - Gemini unavailable this run)\n\n🔗 Apply / View Here\n📡 Source: OpenAI Blog",
-    "url": "https://openai.com/index/human-oversight-of-ai-research",
-    "source": "OpenAI Blog",
-    "score": 10,
-    "created_at": "2026-12-21T13:48:52.796899Z"
-  },
-  {
     "id": "d83a856607b58afde171dc2794f487a0af217e3f32f1498bbb5796650755a056",
     "title": "Market beyond your means",
     "message": "✈️ NEW AVIATION OPPORTUNITY\n\nMarket beyond your means\n\nScore: 10 (keyword fallback - Gemini unavailable this run)\n\n🔗 Apply / View Here\n📡 Source: OpenAI Blog",
@@ -898,5 +889,14 @@
     "source": "Google Alert - Aviation Week",
     "score": 75,
     "created_at": "2026-12-28T19:41:22.108126Z"
+  },
+  {
+    "id": "5d54b99141e6f7f6a91c606d07a064f82ece4ad74ad5c727fbf966a9d96fb60a",
+    "title": "<b>Weekly</b> Recap: Archer reports $275 million loss and registers shares for potential Boeing resale",
+    "message": "✈️ NEW AVIATION OPPORTUNITY\n\nWeekly Recap: Archer reports $275 million loss and registers shares for potential Boeing resale\n\nScore: 50/100\nArcher Aviation Inc (NYSE:ACHR) reported a third-quarter net loss of about $275 million and issued 155.3 million shares as part of its Boeing ...\n\n🔗 Apply / View Here\n📡 Source: Google Alert - Aviation Week",
+    "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.tradingview.com/news/tradingview:748b42c86b0cb:0-weekly-recap-archer-reports-275-million-loss-and-registers-shares-for-potential-boeing-resale/&ct=ga&cd=CAIyGjI0NWYzN2QwMDg1MDU1NDk6Y29tOmVuOlVT&usg=AOvVaw3bk-zA47e2aV1ze_k5nQ2w",
+    "source": "Google Alert - Aviation Week",
+    "score": 50,
+    "created_at": "2026-12-28T19:41:30.418765Z"
   }
 ]
