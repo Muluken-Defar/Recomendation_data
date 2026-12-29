@@ -1,14 +1,5 @@
 [
   {
-    "id": "ab5cb11b3a73d2d27a93a67080a7ffe501ce71cba27a1e176af97283bb4e9f7e",
-    "title": "Miami-bound Air France Boeing 777 diverts to Iceland after cargo hold fire warning",
-    "message": "✈️ NEW AVIATION OPPORTUNITY\n\nMiami-bound Air France Boeing 777 diverts to Iceland after cargo hold fire warning\n\nScore: 60 (keyword fallback - Gemini unavailable this run)\n\n🔗 Apply / View Here\n📡 Source: Aviation24.be",
-    "url": "https://www.aviation24.be/airlines/air-france-klm-group/air-france/miami-bound-air-france-boeing-777-diverts-to-iceland-after-cargo-hold-fire-warning/",
-    "source": "Aviation24.be",
-    "score": 60,
-    "created_at": "2026-12-22T16:22:22.754564Z"
-  },
-  {
     "id": "067435b1d9bfe022a4154a679d339eb00dd1c0bb3425c4c6cf69ba4cbbe62953",
     "title": "Cessna Citation Ascend receives EASA validation, clearing the way for European deliveries",
     "message": "✈️ NEW AVIATION OPPORTUNITY\n\nCessna Citation Ascend receives EASA validation, clearing the way for European deliveries\n\nScore: 60 (keyword fallback - Gemini unavailable this run)\n\n🔗 Apply / View Here\n📡 Source: Aviation24.be",
@@ -898,5 +889,14 @@
     "source": "Google Alert - Aviation Week",
     "score": 65,
     "created_at": "2026-12-29T18:24:19.182164Z"
+  },
+  {
+    "id": "05dd9a80fc384660888e61e2e55b0d60662658519a6f9fc079180fbab19d0a75",
+    "title": "Russia's Import-Substitute SJ-100 Nears Regulatory Approval - Ground News",
+    "message": "✈️ NEW AVIATION OPPORTUNITY\n\nRussia's Import-Substitute SJ-100 Nears Regulatory Approval - Ground News\n\nScore: 55/100\naerotime.aero · Center. Factuality. Ownership. Russia's import-substitute SJ-100 nears regulatory approval. 2 hours ago. topwar ...\n\n🔗 Apply / View Here\n📡 Source: Google Alert - AeroTime",
+    "url": "https://www.google.com/url?rct=j&sa=t&url=https://ground.news/article/imported-sj-100-completed-certification-tests&ct=ga&cd=CAIyGmY3MTVkYmU2MDE4Y2UzMzA6Y29tOmVuOlVT&usg=AOvVaw1nX_QyMow_ojD28bF6unjs",
+    "source": "Google Alert - AeroTime",
+    "score": 55,
+    "created_at": "2026-12-29T18:24:38.574762Z"
   }
 ]
