@@ -1,14 +1,5 @@
 [
   {
-    "id": "92520ad05c5f1e6b57975d86a42d23d57c9b3d0bb709fe31a7e82bb2121f08d9",
-    "title": "Boeing Australia Ready to Start MQ-28 Production in 2027",
-    "message": "✈️ NEW AVIATION OPPORTUNITY\n\nBoeing Australia Ready to Start MQ-28 Production in 2027\n\nScore: 60 (keyword fallback - Gemini unavailable this run)\n\n🔗 Apply / View Here\n📡 Source: The Aviationist",
-    "url": "https://theaviationist.com/2026/12/18/boeing-australia-mq-28-production-in-2027/",
-    "source": "The Aviationist",
-    "score": 60,
-    "created_at": "2026-12-22T16:22:39.334713Z"
-  },
-  {
     "id": "41b45eb0628b8da7cebf77cb6570395e1abb0eb8557788f1f10223f01256f68f",
     "title": "Nigeria’s ValueJet takes delivery of two Boeing 737-800 aircraft",
     "message": "✈️ NEW AVIATION OPPORTUNITY\n\nNigeria’s ValueJet takes delivery of two Boeing 737-800 aircraft\n\nScore: 60 (keyword fallback - Gemini unavailable this run)\n\n🔗 Apply / View Here\n📡 Source: Aviation Ghana",
@@ -898,5 +889,14 @@
     "source": "Google Alert - Aviation Week",
     "score": 85,
     "created_at": "2026-12-29T23:59:14.097610Z"
+  },
+  {
+    "id": "c23639f3b66c4b8d2d751552bfaca7c72e96a434fb91cb41df25a4010647ac29",
+    "title": "Bangladesh Acquires Six T129 Attack Helicopters - Aviation Week",
+    "message": "✈️ NEW AVIATION OPPORTUNITY\n\nBangladesh Acquires Six T129 Attack Helicopters - Aviation Week\n\nScore: 55/100\nThe Bangladesh Air Force has signed a government-to-government contract for six Turkish Aerospace Industries T129 ATAK attack helicopters.\n\n🔗 Apply / View Here\n📡 Source: Google Alert - Aviation Week",
+    "url": "https://www.google.com/url?rct=j&sa=t&url=https://aviationweek.com/defense/aircraft-propulsion/bangladesh-acquires-six-t129-attack-helicopters&ct=ga&cd=CAIyGjI0NWYzN2QwMDg1MDU1NDk6Y29tOmVuOlVT&usg=AOvVaw006S8QQx72qLk1Mjw2PcVw",
+    "source": "Google Alert - Aviation Week",
+    "score": 55,
+    "created_at": "2026-12-29T23:59:20.542419Z"
   }
 ]
