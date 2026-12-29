@@ -1,14 +1,5 @@
 [
   {
-    "id": "78ba536c797759f3801795c25158268e688db0ba9c1bbf560e29a362096c05b8",
-    "title": "Airborne-Innovation 12.15.26: USMC Heaviside, Dubai Air Taxi, MARS Odyssey",
-    "message": "✈️ NEW AVIATION OPPORTUNITY\n\nAirborne-Innovation 12.15.26: USMC Heaviside, Dubai Air Taxi, MARS Odyssey\n\nScore: 70 (keyword fallback - Gemini unavailable this run)\n\n🔗 Apply / View Here\n📡 Source: Aero-News Network",
-    "url": "https://www.aero-news.net/index.cfm?do=main.textpost&id=EE26FF52-52E6-47DD-8A2C-8EE191B40DD6",
-    "source": "Aero-News Network",
-    "score": 70,
-    "created_at": "2026-12-22T16:22:05.324651Z"
-  },
-  {
     "id": "b58553fefe4483a7e7ac774627a9c093a887418951954b4137387fcafead4868",
     "title": "Airborne 12.14.26: AUS $50 Ldg Fee, Santa Monica Reprieve?, SWA Aviatrix Retires",
     "message": "✈️ NEW AVIATION OPPORTUNITY\n\nAirborne 12.14.26: AUS $50 Ldg Fee, Santa Monica Reprieve?, SWA Aviatrix Retires\n\nScore: 90 (keyword fallback - Gemini unavailable this run)\n\n🔗 Apply / View Here\n📡 Source: Aero-News Network",
@@ -898,5 +889,14 @@
     "source": "Aviation24.be",
     "score": 65,
     "created_at": "2026-12-29T02:44:04.483714Z"
+  },
+  {
+    "id": "b76d5d368c8fd3238dbefee6e48eab9465d9003bafd85a3061b9f0d0d17ff549",
+    "title": "FAA extends Cuba flight ban as disruption spreads across Caribbean - AeroTime",
+    "message": "✈️ NEW AVIATION OPPORTUNITY\n\nFAA extends Cuba flight ban as disruption spreads across Caribbean - AeroTime\n\nScore: 50/100\nThe FAA has extended its ban on US flights in Cuban airspace as military strikes disrupt airline operations across the Caribbean.\n\n🔗 Apply / View Here\n📡 Source: Google Alert - AeroTime",
+    "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.aerotime.aero/articles/faa-extends-cuba-flight-ban-caribbean-travel-disruption&ct=ga&cd=CAIyGmY3MTVkYmU2MDE4Y2UzMzA6Y29tOmVuOlVT&usg=AOvVaw0LTGeGX_S2SB8KLqB5CvEd",
+    "source": "Google Alert - AeroTime",
+    "score": 50,
+    "created_at": "2026-12-29T10:12:02.583576Z"
   }
 ]
