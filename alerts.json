@@ -1,14 +1,5 @@
 [
   {
-    "id": "bd59653dc3aab94ae6202ca42640deba528317976e2c0d6b29e837c679104b1d",
-    "title": "Airborne 12.16.26: UAV Pilot Busted, Penn Yan Aero Sold, More Cuba Pilot Drama",
-    "message": "✈️ NEW AVIATION OPPORTUNITY\n\nAirborne 12.16.26: UAV Pilot Busted, Penn Yan Aero Sold, More Cuba Pilot Drama\n\nScore: 95 (keyword fallback - Gemini unavailable this run)\n\n🔗 Apply / View Here\n📡 Source: Aero-News Network",
-    "url": "https://www.aero-news.net/index.cfm?do=main.textpost&id=F816D7F8-E87A-446C-804F-CC34965545AF",
-    "source": "Aero-News Network",
-    "score": 95,
-    "created_at": "2026-12-22T16:22:02.200071Z"
-  },
-  {
     "id": "78ba536c797759f3801795c25158268e688db0ba9c1bbf560e29a362096c05b8",
     "title": "Airborne-Innovation 12.15.26: USMC Heaviside, Dubai Air Taxi, MARS Odyssey",
     "message": "✈️ NEW AVIATION OPPORTUNITY\n\nAirborne-Innovation 12.15.26: USMC Heaviside, Dubai Air Taxi, MARS Odyssey\n\nScore: 70 (keyword fallback - Gemini unavailable this run)\n\n🔗 Apply / View Here\n📡 Source: Aero-News Network",
@@ -898,5 +889,14 @@
     "source": "Simple Flying",
     "score": 75,
     "created_at": "2026-12-29T02:43:47.732676Z"
+  },
+  {
+    "id": "7888395a12991bf994da88f8aa5d142418c5f5c1031fd5899136cadf2d40bd84",
+    "title": "Do you remember? 35 years ago, the “Miracle at Gottröra” – all 129 aboard SAS Flight 751 survived",
+    "message": "✈️ NEW AVIATION OPPORTUNITY\n\nDo you remember? 35 years ago, the “Miracle at Gottröra” – all 129 aboard SAS Flight 751 survived\n\nScore: 65/100\nOn 27 December 1991, Scandinavian Airlines System (SAS) Flight SK751 was involved in one of the most remarkable survivable accidents in commercial aviation history. The McDonnell Douglas MD-81, registered OY-KHO and named Dana Viking, was operating a scheduled service from Stockholm Arlanda to Warsa\n\n🔗 Apply / View Here\n📡 Source: Aviation24.be",
+    "url": "https://www.aviation24.be/do-you-remember/do-you-remember-35-years-ago-the-miracle-at-gottrora-all-129-aboard-sas-flight-751-survived/",
+    "source": "Aviation24.be",
+    "score": 65,
+    "created_at": "2026-12-29T02:44:04.483714Z"
   }
 ]
