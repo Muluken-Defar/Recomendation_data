@@ -1,14 +1,5 @@
 [
   {
-    "id": "241c542baf422d4172980788a123fb8f8335e4cb13bd3a25f0fae08df770d20c",
-    "title": "Assistant Professor (Teaching), Aerospace Flight Dynamics",
-    "message": "✈️ NEW AVIATION OPPORTUNITY\n\nAssistant Professor (Teaching), Aerospace Flight Dynamics\n\nScore: 60 (keyword fallback - Gemini unavailable this run)\n\n🔗 Apply / View Here\n📡 Source: HigherEdJobs - Aerospace Engineering",
-    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179642351",
-    "source": "HigherEdJobs - Aerospace Engineering",
-    "score": 60,
-    "created_at": "2026-12-22T16:27:28.363360Z"
-  },
-  {
     "id": "d5330c0b760c3c2abd463d072d92573ad4e2f1b1491f7cc9b27b6176923f89c4",
     "title": "Leading Edge Aviation Partners with Intuos to Advance Flight Training Safety and Standards Through Next-Generation Monitoring Technology",
     "message": "✈️ NEW AVIATION OPPORTUNITY\n\nLeading Edge Aviation Partners with Intuos to Advance Flight Training Safety and Standards Through Next-Generation Monitoring Technology\n\nScore: 60 (keyword fallback - Gemini unavailable this run)\n\n🔗 Apply / View Here\n📡 Source: Leading Edge Aviation (Pilot Training & Careers)",
@@ -898,5 +889,14 @@
     "source": "Simple Flying",
     "score": 85,
     "created_at": "2026-12-30T00:00:27.667216Z"
+  },
+  {
+    "id": "8812633f78f289ea0ddcf7d6d614d16a9ffe7271607c19c8c44ff9f201476e3a",
+    "title": "XE Jet Embraer ERJ-145 crashes on approach to Owerri, Nigeria, killing four",
+    "message": "✈️ NEW AVIATION OPPORTUNITY\n\nXE Jet Embraer ERJ-145 crashes on approach to Owerri, Nigeria, killing four\n\nScore: 65/100\nAn Embraer ERJ-145 operated by Nigerian airline XE Jet, registered 5N-BZN, crashed on approach to Sam Mbakwe International Cargo Airport in Owerri, Imo State, on 28 December 2026, killing four of the five occupants. The 50-seat regional jet was operating a flight from Abuja’s Nnamdi Azikiwe Internat\n\n🔗 Apply / View Here\n📡 Source: Aviation24.be",
+    "url": "https://www.aviation24.be/manufacturers/embraer/xe-jet-embraer-erj-145-crashes-on-approach-to-owerri-nigeria-killing-four/",
+    "source": "Aviation24.be",
+    "score": 65,
+    "created_at": "2026-12-30T00:00:38.033352Z"
   }
 ]
