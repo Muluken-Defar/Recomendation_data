@@ -1,14 +1,5 @@
 [
   {
-    "id": "618f8588630921b91fc8e22eadce30da7cfd38eab6ffe8b6778599139d97b3b0",
-    "title": "Stokes' law from a Newton-style shell theorem",
-    "message": "✈️ NEW AVIATION OPPORTUNITY\n\nStokes' law from a Newton-style shell theorem\n\nScore: 50/100\narXiv:2612.32118v1 Announce Type: new \nAbstract: The Stokes' drag on a sphere moving at constant velocity through a viscous fluid at low Reynolds number is usually obtained by solving the Stokes equations in spherical coordinates. Using a surface element pairing argument modeled on Newton's famous s\n\n🔗 Apply / View Here\n📡 Source: arXiv - Aerospace",
-    "url": "https://arxiv.org/abs/2612.32118",
-    "source": "arXiv - Aerospace",
-    "score": 50,
-    "created_at": "2026-12-23T02:59:52.618686Z"
-  },
-  {
     "id": "cfac060b54c5856dd52f2ea8b79f6369a0b2940de08e634849db2864e87c076d",
     "title": "Passive stabilization of Mack's first and second modes through phonon-based variable amplitude and phase control",
     "message": "✈️ NEW AVIATION OPPORTUNITY\n\nPassive stabilization of Mack's first and second modes through phonon-based variable amplitude and phase control\n\nScore: 85/100\narXiv:2612.32571v1 Announce Type: new \nAbstract: A variety of passive flow-control technologies have been studied to control Mack's second mode in hypersonic flows. Originally characterized by Mack (1969), Morkovin (1987) described the mode as an acoustic wave trapped between the wall and the sonic \n\n🔗 Apply / View Here\n📡 Source: arXiv - Aerospace",
@@ -898,5 +889,14 @@
     "source": "Google Alert - Aviation Week",
     "score": 85,
     "created_at": "2026-12-31T16:51:44.934875Z"
+  },
+  {
+    "id": "0fe3f4a9623990a95e181899404cd6c6a98a7ff7f1089a7a77c2b0d22083853b",
+    "title": "Senior Systems Software Engineer - (Bristol, England, United Kingdom)",
+    "message": "✈️ NEW AVIATION OPPORTUNITY\n\nSenior Systems Software Engineer - (Bristol, England, United Kingdom)\n\nScore: 95 (keyword fallback)\n\n🔗 Apply / View Here\n📡 Source: Boeing Careers",
+    "url": "https://jobs.boeing.com/job/bristol/senior-systems-software-engineer/185/102861071504",
+    "source": "Boeing Careers",
+    "score": 95,
+    "created_at": "2026-12-31T16:52:13.455820Z"
   }
 ]
